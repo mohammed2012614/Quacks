@@ -1,0 +1,36 @@
+{
+    "lists": {
+        "Register": [
+            {
+                "command": "/register password password",
+                "description": "هذا الامر تستخدمه إذا انت تلعب جافا فقط البيدروك لا يحتاجونه و هو لتتمكن من التحرك و ألعب و لحماية تقدمك اصنع لنفسك باسورد قوي"
+            },
+            {
+                "command": "/login password",
+                "description": "هذا الامر إذا أنت سويت امر \n/register password password \nمن قبل و الان يكتب لك بي الاحمر \n/login"
+            }
+        ],
+        "Tp": [
+            {
+                "command": "/tpa (name)",
+                "description": "هذا الأمر إذا تريد الانتقال الى شخص بشرط انه يقبل"
+            },
+            {
+                "command": "/tpahere (name)",
+                "description": "هذا الامر إذا تريد من شخص الانتقال لك"
+            },
+            {
+                "command": "/tpaccept",
+                "description": "هذا الأمر إذا ارسل لك احد احد الأمرين:\n/tpahere (name)\n/tpa (name)\nو تريد ان تقبل انه ياتي لك او أنت تذهب له"
+            }
+        ]
+    },
+    "ping_daily": [],
+    "ping_weekly": [],
+    "ping_monthly": [],
+    "last_reset": {
+        "day": 15,
+        "week": 0,
+        "month": 7
+    }
+}
